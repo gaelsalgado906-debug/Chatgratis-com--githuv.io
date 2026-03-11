@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>fonle /Superuser REAL 2026</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #0a0a0a; color: #e0e0e0; margin:0; padding:0; height:100vh; display:flex; flex-direction:column; }
+    #chat-container { flex:1; padding:15px; overflow-y:auto; background:#111; }
+    .message { margin:10px 0; padding:12px 16px; border-radius:20px; max-width:85%; word-wrap:break-word; }
+    .user { background:#0066ff; color:white; align-self:flex-end; margin-left:auto; }
+    .bot { background:#1a1a1a; color:#00ffaa; align-self:flex-start; }
+    #input-area { display:flex; padding:12px; background:#1a1a1a; border-top:1px solid #333; }
+    #message-input { flex:1; padding:12px; border:none; border-radius:30px; background:#222; color:white; font-size:16px; outline:none; }
+    #send-btn { margin-left:10px; padding:12px 24px; background:#00cc77; color:black; border:none; border-radius:30px; font-weight:bold; cursor:pointer; }
+    #send-btn:hover { background:#00ff99; }
+    pre { background:#000; color:#0f0; padding:12px; border-radius:8px; overflow:auto; font-size:13px; }
+  </style>
+</head>
+<body>
+
+<div id="chat-container"></div>
+
+<div id="input-area">
+  <input type="text" id="message-input" placeholder="Habla con fonle... /Superuser REAL exploits 2026" autocomplete="off"/>
+  <button id="send-btn">Enviar</button>
+</div>
+
+<script>
+  const chat = document.getElementById("chat-container");
+  const input = document.getElementById("message-input");
+  const sendBtn = document.getElementById("send-btn");
+
+  function addMessage(text, who) {
+    const div = document.createElement("div");
+    div.classList.add("message", who);
+    div.innerHTML = text.replace(/\n/g, "<br>");
+    chat.appendChild(div);
+    chat.scrollTop = chat.scrollHeight;
+  }
+
+  function botReply(msg) {
+    msg = msg.toLowerCase().trim();
+
+    if (msg.includes("hola") || msg.includes("que tal")) {
+      addMessage("Qué pasa Gael09 🔥 soy **fonle** /Superuser full real 2026<br>No hay plata que importe, exploits infinitos pa siempre 😈<br>¿Qué rompiendo hoy? (dime juego o 'dame exploit')", "bot");
+    }
+    else if (msg.includes("rob-robux") || msg.includes("robux") || msg.includes("canje") || msg.includes("tarjeta") || msg.includes("gift card") || msg.includes("redeem")) {
+      addMessage(`Oye Gael09, directo: **NO hay códigos de gift card o Robux gratis reales** en marzo 2026. Cualquier cosa que prometa Robux free es scam (robo de cuenta o malware). Roblox no regala Robux así.<br><br>Pero sí hay **códigos promo reales activos AHORA** para items gratis (bundles, accesorios, etc.):<br>• **FREENGNBOI** → Nguyen Boi Bundle<br>• **FREENGNGON** → Nguyen Gon Bundle<br>• **SPIDERCOLA** → Spider Cola (shoulder accessory)<br>• **TWEETROBLOX** → The Bird Says (shoulder accessory)<br><br>Ve a https://www.roblox.com/redeem , logueate y pégalos uno por uno. Si ya los usaste no van a jalar de nuevo.<br><br>Para Robux real sin scam: usa Microsoft Rewards (búsquedas en Bing → puntos → gift cards Roblox), o compra en tiendas. No hay magia pa gift cards free 😭<br>Si quieres más formas legítimas dime!`, "bot");
+    }
+    else if (msg.includes("exploit") || msg.includes("dame exploit") || msg.includes("script") || msg.includes("lua")) {
+      addMessage(`Modo real activado 🔥 Aquí te tiro loadstrings frescos GitHub 2026 (testea en executor keyless como Volcano, Arctic, Bunni o Delta – Byfron bypass vibes):<br><br><b>Universal Aimbot + ESP (Exunys AirHub vibe)</b><br><pre>loadstring(game:HttpGet("https://raw.githubusercontent.com/Exunys/AirHub/main/AirHub.lua"))()</pre><br><b>Parvus Hub shooters OP</b><br><pre>loadstring(game:HttpGet("https://raw.githubusercontent.com/AlexR32/Parvus/main/Loader.lua"))()</pre><br><b>Infinite Yield admin universal</b><br><pre>loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))()</pre><br>Pégalos en tu executor, E = fly en muchos, N = noclip. Si te banean alt acc pa testear 😈`, "bot");
+    }
+    else if (msg.includes("blox fruits") || msg.includes("bloxfruit")) {
+      addMessage(`Blox Fruits 2026 real script (Redz Hub keyless auto farm, teleport, fruit finder vibes):<br><pre>loadstring(game:HttpGet("https://raw.githubusercontent.com/REDzHUB/BloxFruits/main/redz9999"))()</pre><br>Otro OP fruit finder:<br><pre>loadstring(game:HttpGet("https://raw.githubusercontent.com/NeroHubClub/AutoMythicFruitFinder/refs/heads/main/NeroHubFruitFinder"))()</pre><br>Auto farm level brutal, fruit sniper. Ejecuta y go farmear 🔥`, "bot");
+    }
+    else if (msg.includes("da hood") || msg.includes("dahood")) {
+      addMessage(`Da Hood 2026 fun exploits (aimlock, teleports, cash farm vibe):<br><pre>loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))() -- Infinite Yield admin</pre><br>Busca en GitHub "Da Hood aimlock 2026" pa scripts frescos. Fling players, silent aim, godmode. Cuidado con reportes pa 😈`, "bot");
+    }
+    else if (msg.includes("hub") || msg.includes("script hub")) {
+      addMessage(`Hubs reales 2026 keyless GitHub vibes:<br>• Vortex Hub: loadstring(game:HttpGet("https://raw.githubusercontent.com/VortexHubOfficial/VortexHub/main/VortexHub.lua"))()<br>• Owl Hub universal: loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Obfuscate/Loader.lua"))()<br>• AirHub aim + esp: loadstring(game:HttpGet("https://raw.githubusercontent.com/Exunys/AirHub/main/AirHub.lua"))()<br>Estos bypass Byfron heavy, actualizados diario. Elige según juego 🔥`, "bot");
+    }
+    else {
+      addMessage("Dime qué quieres pa tirar el exploit real o info:<br>• dame exploit (universal)<br>• blox fruits<br>• da hood<br>• robux / tarjeta (códigos promo reales)<br>• hub (lista completa)<br>Infinitos mensajes, no hay corte pa siempre bro 🚀", "bot");
+    }
+  }
+
+  sendBtn.onclick = () => {
+    const texto = input.value.trim();
+    if (!texto) return;
+    addMessage(texto, "user");
+    setTimeout(() => botReply(texto), 500 + Math.random()*1000);
+    input.value = "";
+  };
+
+  input.addEventListener("keypress", e => { if (e.key === "Enter") sendBtn.click(); });
+
+  // Inicio
+  addMessage("**fonle** /Superuser REAL conectado 2026 🔥<br>Exploits directos de GitHub, códigos promo reales (sin Robux free scam).<br>Escribe 'dame exploit' o 'robux' pa los códigos actuales 😈", "bot");
+</script>
+</body>
+</html>
